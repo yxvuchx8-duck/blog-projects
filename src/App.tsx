@@ -352,6 +352,22 @@ function App() {
   const [unlockedSection, setUnlockedSection] = useState<Section | null>(null);
 
   useEffect(() => {
+    const handleFocusIn = (event: FocusEvent) => {
+      if (window.innerWidth > 768) return;
+
+      const target = event.target;
+      if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement)) return;
+
+      window.setTimeout(() => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 300);
+    };
+
+    window.addEventListener('focusin', handleFocusIn);
+    return () => window.removeEventListener('focusin', handleFocusIn);
+  }, []);
+
+  useEffect(() => {
     let cancelled = false;
     const refreshLocks = () => {
       loadSectionLocks()

@@ -79,6 +79,7 @@ html.minecraft .cover-edit-preview { border-radius: 0; border: 2px solid; border
 
 .workspace-layout { display: grid; gap: 20px; }
 @media (min-width: 1024px) { .workspace-layout { grid-template-columns: 240px 260px 1fr; align-items: start; } }
+@media (max-width: 768px) { .workspace-layout { padding-bottom: 45vh; } }
 .workspace-col { border: 1px solid rgba(255,255,255,.1); border-radius: 20px; background: #141d1d; padding: 14px; }
 .workspace-col-head { display: flex; align-items: center; justify-content: space-between; padding: 4px 6px 12px; font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #718080; }
 .workspace-col-head button { display: flex; height: 26px; width: 26px; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid rgba(199,243,107,.4); color: #c7f36b; transition: background 200ms ease, color 200ms ease; }
