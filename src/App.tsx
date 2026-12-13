@@ -254,9 +254,9 @@ function HomePage({ onNavigate, sectionLocks }: { onNavigate: (route: Route) => 
         <div className="mx-auto grid max-w-7xl gap-4 px-6 py-10 sm:px-10 sm:py-14 lg:grid-cols-4 lg:px-16">
           <motion.a
             data-testid="action-about"
-            href="https://amarpreetsahoo.framer.website/"
+            href="https://amar-portfolio-sahoo.vercel.app/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="action-card action-cyan"
             initial={{ opacity: 0, y: 34 }}
             whileInView={{ opacity: 1, y: 0 }}
